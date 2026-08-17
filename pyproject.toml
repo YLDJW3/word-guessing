@@ -1,0 +1,13 @@
+[project]
+name = "word-guessing"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.100",
+    "gensim>=4.3.0",
+    "numpy>=1.24",
+    "opencc-python-reimplemented>=0.1.7",
+    "uvicorn[standard]>=0.20",
+]
