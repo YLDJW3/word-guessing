@@ -20,6 +20,8 @@ pip install -r requirements.txt
 # 2. Download word vectors (~1.5GB from Google Drive)
 bash download_vectors.sh
 # If the script can't download automatically, it prints manual instructions.
+# The origin data should be saved as data/sgns.merge.word.
+# After game started, some proxy file like sgns.merge.word.limit1000000.kv.vectors.npy is generated.
 ```
 
 ## Single-player CLI

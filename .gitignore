@@ -10,3 +10,6 @@ __pycache__/
 
 # Background process logs / pid files (make server-bg / tunnel-bg)
 logs/
+
+# overhead
+.DS_Store
